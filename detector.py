@@ -6,7 +6,7 @@ import requests
 import time
 
 # ---------------- CONFIG ----------------
-VT_API_KEY = "a663757528087670fc08d5fb345be1d7c664941eb26842c94c651e2c9f647354"  # 👈 Replace with your real key
+VT_API_KEY = "a663757528087670fc08d5fb345be1d7c664941eb26842c94c651e2c9f647354"  # API KEY
 
 
 # ---------------- VirusTotal Functions ----------------
